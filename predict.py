@@ -68,23 +68,23 @@ def _stable_cache_key(url: str) -> str:
 
 # GitHub raw content URLs for models
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")
-PRIMARY_REPO_RAW   = "https://raw.githubusercontent.com/cynthiaofpower/myfinalmodel/main"
-PRIMARY_REPO_LFS   = "https://media.githubusercontent.com/media/cynthiaofpower/myfinalmodel/main"
-SECONDARY_REPO_RAW = "https://raw.githubusercontent.com/RexyOP/myfinalmodel/main"
-SECONDARY_REPO_LFS = "https://media.githubusercontent.com/media/RexyOP/myfinalmodel/main"
+PRIMARY_REPO_RAW    = "https://raw.githubusercontent.com/cynthiaofpower/myfinalmodel/main"
+PRIMARY_REPO_LFS    = "https://media.githubusercontent.com/media/cynthiaofpower/myfinalmodel/main"
+SECONDARY_REPO_RAW = "https://raw.githubusercontent.com/cynthiaofpower/myfinalmodel/main"
+SECONDARY_REPO_LFS = "https://media.githubusercontent.com/media/cynthiaofpower/myfinalmodel/main"
 
 # .onnx files are stored in Git LFS — must use media URL
 # .json files are plain text — use raw URL
-PRIMARY_ONNX_URL     = f"{PRIMARY_REPO_RAW}/hallotwo.onnx"
+PRIMARY_ONNX_URL     = f"{PRIMARY_REPO_LFS}/hallotwo.onnx"
 PRIMARY_LABELS_URL   = f"{PRIMARY_REPO_RAW}/hallotwo.json"
-SECONDARY_ONNX_URL   = f"{SECONDARY_REPO_LFS}/thanskgiving.onnx"
-SECONDARY_LABELS_URL = f"{SECONDARY_REPO_RAW}/thanksgiving.json"
+SECONDARY_ONNX_URL   = f"{SECONDARY_REPO_LFS}/halloween.onnx"
+SECONDARY_LABELS_URL = f"{SECONDARY_REPO_RAW}/event_labels.json"
 
 CACHE_DIR = os.path.join(os.path.dirname(os.path.realpath(__file__)), "model_cache")
-PRIMARY_ONNX_PATH     = os.path.join(CACHE_DIR, "hallotwo.onnx")
-PRIMARY_LABELS_PATH   = os.path.join(CACHE_DIR, "hallotwo.json")
-SECONDARY_ONNX_PATH   = os.path.join(CACHE_DIR, "thanksgiving.onnx")
-SECONDARY_LABELS_PATH = os.path.join(CACHE_DIR, "thanksgiving.json")
+PRIMARY_ONNX_PATH    = os.path.join(CACHE_DIR, "hallotwo.onnx")
+PRIMARY_LABELS_PATH  = os.path.join(CACHE_DIR, "hallotwo.json")
+SECONDARY_ONNX_PATH  = os.path.join(CACHE_DIR, "halloween.onnx")
+SECONDARY_LABELS_PATH = os.path.join(CACHE_DIR, "event_labels.json")
 
 # -----------------------------------------------------------------------
 # Lazy loading toggle
