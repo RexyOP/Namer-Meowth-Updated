@@ -69,9 +69,9 @@ def _stable_cache_key(url: str) -> str:
 # GitHub raw content URLs for models
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")
 PRIMARY_REPO_RAW    = "https://raw.githubusercontent.com/RexyOP/myfinalmodel/main"
-PRIMARY_REPO_LFS    = "https://media.githubusercontent.com/media/RexyOP//myfinalmodel/main"
-SECONDARY_REPO_RAW = "https://raw.githubusercontent.com/RexyOP//myfinalmodel/main"
-SECONDARY_REPO_LFS = "https://media.githubusercontent.com/media/RexyOP//myfinalmodel/main"
+PRIMARY_REPO_LFS    = "https://media.githubusercontent.com/media/RexyOP/myfinalmodel/main"
+SECONDARY_REPO_RAW = "https://raw.githubusercontent.com/RexyOP/myfinalmodel/main"
+SECONDARY_REPO_LFS = "https://media.githubusercontent.com/media/RexyOP/myfinalmodel/main"
 
 # .onnx files are stored in Git LFS — must use media URL
 # .json files are plain text — use raw URL
@@ -103,7 +103,7 @@ LAZY_LOAD_MODELS = False
 # With SECONDARY disabled, predictions use the primary result only.
 # -----------------------------------------------------------------------
 ENABLE_PRIMARY_MODEL   = True
-ENABLE_SECONDARY_MODEL = False
+ENABLE_SECONDARY_MODEL = True
 
 # -----------------------------------------------------------------------
 # Confidence thresholds — edit these to tune prediction behaviour
