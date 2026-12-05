@@ -68,22 +68,21 @@ def _stable_cache_key(url: str) -> str:
 
 # GitHub raw content URLs for models
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")
-PRIMARY_REPO_RAW    = "https://raw.githubusercontent.com/RexyOP/myfinalmodel/main"
-PRIMARY_REPO_LFS    = "https://media.githubusercontent.com/media/RexyOP/myfinalmodel/main"
+PRIMARY_REPO_RAW = "https://raw.githubusercontent.com/RexyOP/myfinalmodel/main"
+PRIMARY_REPO_LFS = "https://media.githubusercontent.com/media/RexyOP/myfinalmodel/main"
 SECONDARY_REPO_RAW = "https://raw.githubusercontent.com/RexyOP/myfinalmodel/main"
 SECONDARY_REPO_LFS = "https://media.githubusercontent.com/media/RexyOP/myfinalmodel/main"
 
-# .onnx files are stored in Git LFS — must use media URL
-# .json files are plain text — use raw URL
-PRIMARY_ONNX_URL     = f"{PRIMARY_REPO_LFS}/hallotwo.onnx"
-PRIMARY_LABELS_URL   = f"{PRIMARY_REPO_RAW}/hallotwo.json"
-SECONDARY_ONNX_URL   = f"{PRIMARY_REPO_LFS}/event.onnx"
-SECONDARY_LABELS_URL = f"{PRIMARY_REPO_RAW}/event_labels.json"
+# .onnx files stored in Git LFS use media URL; plain-text .json and non-LFS .onnx use raw URL
+PRIMARY_ONNX_URL = f"{PRIMARY_REPO_LFS}/hallotwo.onnx"
+PRIMARY_LABELS_URL = f"{PRIMARY_REPO_RAW}/hallotwo.json"
+SECONDARY_ONNX_URL = f"{SECONDARY_REPO_RAW}/event.onnx"
+SECONDARY_LABELS_URL = f"{SECONDARY_REPO_RAW}/event_labels.json"
 
 CACHE_DIR = os.path.join(os.path.dirname(os.path.realpath(__file__)), "model_cache")
-PRIMARY_ONNX_PATH    = os.path.join(CACHE_DIR, "hallotwo.onnx")
-PRIMARY_LABELS_PATH  = os.path.join(CACHE_DIR, "hallotwo.json")
-SECONDARY_ONNX_PATH  = os.path.join(CACHE_DIR, "event.onnx")
+PRIMARY_ONNX_PATH = os.path.join(CACHE_DIR, "hallotwo.onnx")
+PRIMARY_LABELS_PATH = os.path.join(CACHE_DIR, "hallotwo.json")
+SECONDARY_ONNX_PATH = os.path.join(CACHE_DIR, "event.onnx")
 SECONDARY_LABELS_PATH = os.path.join(CACHE_DIR, "event_labels.json")
 # -----------------------------------------------------------------------
 # Lazy loading toggle
