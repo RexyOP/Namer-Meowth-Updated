@@ -3282,5 +3282,70 @@
     "is_variant": false,
     "variant_of": null,
     "rarity": "Event"
+  },
+  {
+    "dex_number": 88,
+    "name": "Pottery Alolan Grimer",
+    "other_names": {
+      "🇬🇧": [
+        "Pottery Alolan Grimer",
+        "Ev Alolan Grimer"
+      ]
+    },
+    "is_variant": false,
+    "variant_of": null,
+    "rarity": "Event"
+  },
+  {
+    "dex_number": 167,
+    "name": "Knitting Spinarak ft. Pincurchin",
+    "other_names": {
+      "🇬🇧": [
+        "Knitting Spinarak ft. Pincurchin",
+        "Ev Spinarak"
+      ]
+    },
+    "is_variant": false,
+    "variant_of": null,
+    "rarity": "Event"
+  },
+  {
+    "dex_number": 20,
+    "name": "Clockwork Alolan Raticate",
+    "other_names": {
+      "🇬🇧": [
+        "Clockwork Alolan Raticate",
+        "Ev Alolan Raticate"
+      ]
+    },
+    "is_variant": false,
+    "variant_of": null,
+    "rarity": "Event"
+  },
+  {
+    "dex_number": 708,
+    "name": "Woodworking Phantump",
+    "other_names": {
+      "🇬🇧": [
+        "Woodworking Phantump",
+        "Ev Phantump"
+      ]
+    },
+    "is_variant": false,
+    "variant_of": null,
+    "rarity": "Event"
+  },
+  {
+    "dex_number": 798,
+    "name": "Origami Kartana",
+    "other_names": {
+      "🇬🇧": [
+        "Origami Kartana",
+        "Ev Kartana"
+      ]
+    },
+    "is_variant": false,
+    "variant_of": null,
+    "rarity": "Event"
   }
 ]
